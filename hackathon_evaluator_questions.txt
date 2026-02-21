@@ -1,0 +1,37 @@
+# SkillUpSenpai - Hackathon Evaluator Q&A
+
+### 1. What is the core Tech Stack?
+- **Frontend:** React.js, Lucide-React (Icons), Recharts (Data Visualization).
+- **Backend:** Node.js, Express.js.
+- **Database:** MongoDB (via Mongoose ODM).
+- **Authentication:** Firebase Auth (Multi-provider support: Email, Google, Anonymous).
+- **Styling:** Vanilla CSS with a custom-built dynamic Design System (supports Themes & Dark Mode).
+
+### 2. Which APIs are used in this project?
+- **Internal API (Custom Express Routes):**
+    - `/api/users/sync`: Syncs Firebase user profiles with MongoDB.
+    - `/api/quiz/:topic`: Fetches real-time quiz questions from the DB.
+    - `/api/users/result`: Saves quiz scores and persists history for analytics.
+    - `/api/roadmap/:topic`: Retrieves structured learning paths.
+    - `/api/users/toggle-step`: Tracks and persists learning roadmap progress.
+- **External/Browser APIs:**
+    - **Web Speech API:** Used for the Voice Assistant Bot to process natural language commands.
+    - **Firebase Auth API:** Manages global user sessions and security.
+    - **YouTube Data (Image API):** Dynamically fetches thumbnails for roadmap resources (`https://img.youtube.com/vi/ID/mqdefault.jpg`).
+
+### 3. How does the Voice Assistant work?
+The Voice Assistant uses the `window.webkitSpeechRecognition` (Web Speech API). It listens for specific keywords (like "Data Science" or "Dark Mode") and triggers internal React state changes (for theme) or React Router navigation (for career paths).
+
+### 4. How are the Learning Roadmaps and Analytics connected?
+The roadmaps are data-driven models stored in MongoDB. When a user marks a step as "Completed", an API call updates the user's `completedRoadmapSteps` array in MongoDB. The **Analysis Page** then fetches this array and uses **Recharts** to calculate the percentage of curriculum completion in real-time.
+
+### 5. Why use both Firebase and MongoDB?
+We use **Firebase** for its industry-standard security and ease of handling real-time authentication (Google Sign-In, etc.). We use **MongoDB** to have full control over complex relational data like quiz history, multi-step progress tracking, and structured learning resources, which is more cost-effective and scalable for a student portal.
+
+### 6. Potential Complexity Questions:
+- **Q: How do you handle the "auth/operation-not-allowed" error for Google Sign-In?**
+  - A: This is resolved by enabling the Google Provider in the Firebase Console and configuring the Project Support Email.
+- **Q: How do the charts handle new users with no data?**
+  - A: The frontend implements "Empty State" handling to display placeholders or "No data available" messages instead of crashing.
+- **Q: How do you ensure the Resume Builder is printable?**
+  - A: We use CSS `@media print` queries to hide navigation toolbars and optimize the layout for A4 PDF generation.

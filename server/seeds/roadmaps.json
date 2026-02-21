@@ -1,0 +1,202 @@
+[
+    {
+        "topic": "data-science",
+        "title": "Data Science",
+        "steps": [
+            {
+                "title": "Python & Statistics",
+                "description": "Learn the fundamentals of Python and statistical concepts like probability, distributions, and hypothesis testing.",
+                "resources": [
+                    {
+                        "title": "Statistics for Data Science",
+                        "url": "https://www.youtube.com/watch?v=1uRAs-fE0nQ"
+                    }
+                ],
+                "order": 1
+            },
+            {
+                "title": "Data Manipulation (Pandas)",
+                "description": "Master data cleaning and manipulation using Pandas and NumPy.",
+                "resources": [
+                    {
+                        "title": "Pandas Tutorial",
+                        "url": "https://www.youtube.com/watch?v=vmEHCJofSlg"
+                    }
+                ],
+                "order": 2
+            },
+            {
+                "title": "Machine Learning Foundations",
+                "description": "Understand Supervised and Unsupervised learning with Scikit-learn.",
+                "resources": [
+                    {
+                        "title": "ML for Beginners",
+                        "url": "https://www.youtube.com/watch?v=hDKC923Gw0w"
+                    }
+                ],
+                "order": 3
+            }
+        ],
+        "finalGoal": "Become a Data Scientist"
+    },
+    {
+        "topic": "ai-&-machine-learning",
+        "title": "AI & Machine Learning",
+        "steps": [
+            {
+                "title": "Linear Algebra & Calculus",
+                "description": "Revisit the math behind neural networks.",
+                "resources": [
+                    {
+                        "title": "Math for Machine Learning",
+                        "url": "https://www.youtube.com/watch?v=KzZ_9O0T9zU"
+                    }
+                ],
+                "order": 1
+            },
+            {
+                "title": "Deep Learning & Neural Networks",
+                "description": "Learn about perceptrons, backpropagation, and multi-layer networks.",
+                "resources": [
+                    {
+                        "title": "Neural Networks Explained",
+                        "url": "https://www.youtube.com/watch?v=aircAruvnKk"
+                    }
+                ],
+                "order": 2
+            },
+            {
+                "title": "Computer Vision / NLP",
+                "description": "Specialized fields like CNNs or Transformers.",
+                "resources": [
+                    {
+                        "title": "Intro to CNNs",
+                        "url": "https://www.youtube.com/watch?v=zfiSAzpy9NM"
+                    }
+                ],
+                "order": 3
+            }
+        ],
+        "finalGoal": "Become an AI Engineer"
+    },
+    {
+        "topic": "backend-engineering",
+        "title": "Backend Engineering",
+        "steps": [
+            {
+                "title": "Networking & Protocols",
+                "description": "Understand HTTP/HTTPS, WebSockets, and OSI model.",
+                "resources": [
+                    {
+                        "title": "HTTP Basics",
+                        "url": "https://www.youtube.com/watch?v=iYM2zFP3Zn0"
+                    }
+                ],
+                "order": 1
+            },
+            {
+                "title": "Database Design (SQL & NoSQL)",
+                "description": "Master relational design and document-based indexing.",
+                "resources": [
+                    {
+                        "title": "Database Design Guide",
+                        "url": "https://www.youtube.com/watch?v=ztHopE5Wnpc"
+                    }
+                ],
+                "order": 2
+            },
+            {
+                "title": "System Architecture",
+                "description": "Learn about caching, message queues, and microservices.",
+                "resources": [
+                    {
+                        "title": "System Design for Beginners",
+                        "url": "https://www.youtube.com/watch?v=m8Icp_MC7YQ"
+                    }
+                ],
+                "order": 3
+            }
+        ],
+        "finalGoal": "Become a Backend Architect"
+    },
+    {
+        "topic": "mobile-app-dev",
+        "title": "Mobile App Development",
+        "steps": [
+            {
+                "title": "UI/UX for Mobile",
+                "description": "Learn human interface guidelines and material design.",
+                "resources": [
+                    {
+                        "title": "App Design Basics",
+                        "url": "https://www.youtube.com/watch?v=zHAa-m16NGk"
+                    }
+                ],
+                "order": 1
+            },
+            {
+                "title": "Cross-Platform Frameworks",
+                "description": "Build apps with React Native or Flutter.",
+                "resources": [
+                    {
+                        "title": "React Native in 100 Seconds",
+                        "url": "https://www.youtube.com/watch?v=gvkqO_9H_C8"
+                    }
+                ],
+                "order": 2
+            },
+            {
+                "title": "App Store Deployment",
+                "description": "Learn how to publish to Play Store and App Store.",
+                "resources": [
+                    {
+                        "title": "Deploying Mobile Apps",
+                        "url": "https://www.youtube.com/watch?v=7zG9Hl-E6p0"
+                    }
+                ],
+                "order": 3
+            }
+        ],
+        "finalGoal": "Become a Senior App Developer"
+    },
+    {
+        "topic": "devops-&-cloud",
+        "title": "DevOps & Cloud",
+        "steps": [
+            {
+                "title": "Linux & Scripting",
+                "description": "Master the terminal and Bash/Python scripting.",
+                "resources": [
+                    {
+                        "title": "Linux for Beginners",
+                        "url": "https://www.youtube.com/watch?v=wBp0Rb-ZJak"
+                    }
+                ],
+                "order": 1
+            },
+            {
+                "title": "CI/CD & Containers",
+                "description": "Learn Docker and GitHub Actions.",
+                "resources": [
+                    {
+                        "title": "Docker Tutorial",
+                        "url": "https://www.youtube.com/watch?v=3c-iBn7Eebc"
+                    }
+                ],
+                "order": 2
+            },
+            {
+                "title": "Cloud Providers (AWS/GCP)",
+                "description": "Understand EC2, S3, and Lambda.",
+                "resources": [
+                    {
+                        "title": "AWS for Beginners",
+                        "url": "https://www.youtube.com/watch?v=Z3SYDTnjsS8"
+                    }
+                ],
+                "order": 3
+            }
+        ],
+        "finalGoal": "Become a DevOps Lead"
+    }
+]

@@ -1,0 +1,327 @@
+[
+    {
+        "topic": "data-science",
+        "questions": [
+            {
+                "question": "What is the primary library used for data manipulation in Python?",
+                "options": [
+                    "NumPy",
+                    "Pandas",
+                    "Matplotlib",
+                    "Scikit-learn"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Pandas provides data structures like DataFrames for efficient data analysis.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "Which of these is a supervised learning algorithm?",
+                "options": [
+                    "K-Means",
+                    "Linear Regression",
+                    "PCA",
+                    "DBSCAN"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Linear Regression predicts a target variable based on input features using labeled data.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "What does 'P-value' represent in statistics?",
+                "options": [
+                    "Probability of the null hypothesis being true",
+                    "The peak of a distribution",
+                    "The power of a test",
+                    "Probability of observing the results given the null hypothesis is true"
+                ],
+                "correctAnswer": 3,
+                "explanation": "A small p-value indicates that the observed data is unlikely under the null hypothesis.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "Which encoding method is used for categorical variables with no intrinsic order?",
+                "options": [
+                    "Ordinal Encoding",
+                    "One-Hot Encoding",
+                    "Label Encoding",
+                    "Binary Encoding"
+                ],
+                "correctAnswer": 1,
+                "explanation": "One-Hot Encoding creates binary columns for each category.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What is 'Overfitting' in Machine Learning?",
+                "options": [
+                    "Model performs well on training data but poorly on unseen data",
+                    "Model is too simple to capture patterns",
+                    "Model takes too long to train",
+                    "Model uses too much memory"
+                ],
+                "correctAnswer": 0,
+                "explanation": "Overfitting happens when a model learns the noise in the training data instead of the actual pattern.",
+                "difficulty": "medium"
+            }
+        ]
+    },
+    {
+        "topic": "ai-&-machine-learning",
+        "questions": [
+            {
+                "question": "What is the function of an activation function in a neural network?",
+                "options": [
+                    "To normalize inputs",
+                    "To introduce non-linearity",
+                    "To speed up training",
+                    "To reduce the number of neurons"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Without non-linear activation functions, the network would just be a linear transformation.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "Which algorithm is commonly used for Gradient Descent optimization?",
+                "options": [
+                    "K-NN",
+                    "Adam",
+                    "Decision Tree",
+                    "SVM"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Adam (Adaptive Moment Estimation) is an iterative optimization algorithm.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What does CNN stand for in Deep Learning?",
+                "options": [
+                    "Computer Neural Network",
+                    "Centralized Node Network",
+                    "Convolutional Neural Network",
+                    "Circular Node Network"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Convolutional Neural Networks are primarily used for image processing.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "What is 'Reinforcement Learning'?",
+                "options": [
+                    "Learning from labeled data",
+                    "Learning through trial and error with rewards",
+                    "Predicting categories",
+                    "Grouping similar data points"
+                ],
+                "correctAnswer": 1,
+                "explanation": "RL agents learn by interacting with an environment to maximize cumulative reward.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What is the purpose of 'Backpropagation'?",
+                "options": [
+                    "To forward data through the network",
+                    "To update weights based on the loss function",
+                    "To delete unused neurons",
+                    "To visualize the model"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Backpropagation calculates the gradient of the loss function with respect to the weights.",
+                "difficulty": "hard"
+            }
+        ]
+    },
+    {
+        "topic": "backend-engineering",
+        "questions": [
+            {
+                "question": "What does 'ACID' stand for in database transactions?",
+                "options": [
+                    "Atomic, Consistent, Independent, Durable",
+                    "Atomicity, Consistency, Isolation, Durability",
+                    "Active, Central, Integrated, Data",
+                    "Access, Control, Index, Distribution"
+                ],
+                "correctAnswer": 1,
+                "explanation": "ACID properties ensure reliable processing of database transactions.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "Which status code represents 'Internal Server Error'?",
+                "options": [
+                    "400",
+                    "404",
+                    "500",
+                    "502"
+                ],
+                "correctAnswer": 2,
+                "explanation": "500 is a generic error message when the server encounters an unexpected condition.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "What is the role of a Load Balancer?",
+                "options": [
+                    "To store large files",
+                    "To distribute incoming traffic across multiple servers",
+                    "To encrypt database data",
+                    "To compile code"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Load balancing prevents any single server from becoming a bottleneck.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "What is Redis primarily used for?",
+                "options": [
+                    "Permanent file storage",
+                    "In-memory caching and data structure store",
+                    "Developing user interfaces",
+                    "Running virtual machines"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Redis is a very fast, in-memory key-value store used for caching.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What is an 'Idempotent' API method?",
+                "options": [
+                    "A method that always fails",
+                    "A method that can be called multiple times without different results",
+                    "A method that requires authentication",
+                    "A method that only works on GET requests"
+                ],
+                "correctAnswer": 1,
+                "explanation": "PUT and DELETE are typically idempotent methods.",
+                "difficulty": "hard"
+            }
+        ]
+    },
+    {
+        "topic": "mobile-app-dev",
+        "questions": [
+            {
+                "question": "Which language is primarily used for native Android development today?",
+                "options": [
+                    "Swift",
+                    "Java",
+                    "Kotlin",
+                    "C++"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Kotlin is now the preferred language recommended by Google for Android.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "What is Flutter?",
+                "options": [
+                    "A JavaScript library",
+                    "An UI toolkit for building cross-platform apps",
+                    "A database system",
+                    "A cloud provider"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Flutter allows developers to build apps for iOS, Android, and web from a single codebase.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "In React Native, what is the 'Bridge'?",
+                "options": [
+                    "A link between two servers",
+                    "The layer that communicates between JS and Native modules",
+                    "A UI component for navigation",
+                    "A testing tool"
+                ],
+                "correctAnswer": 1,
+                "explanation": "The bridge allows asynchronous communication between JavaScript and the native side.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What is 'CocoaPods'?",
+                "options": [
+                    "A coffee brand",
+                    "A dependency manager for Swift/Objective-C projects",
+                    "An Android emulator",
+                    "A cloud storage for mobile apps"
+                ],
+                "correctAnswer": 1,
+                "explanation": "CocoaPods is used to manage third-party libraries in iOS projects.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What does 'Hot Reload' do in mobile development?",
+                "options": [
+                    "Restarts the whole phone",
+                    "Injects updated code files without losing app state",
+                    "Clears the app cache",
+                    "Deletes the app and reinstalls it"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Hot reload speeds up development by showing changes almost instantly.",
+                "difficulty": "easy"
+            }
+        ]
+    },
+    {
+        "topic": "devops-&-cloud",
+        "questions": [
+            {
+                "question": "What is the main purpose of Docker?",
+                "options": [
+                    "To write code",
+                    "To containerize applications for consistent environments",
+                    "To store passwords",
+                    "To design UI"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Docker allows packaging an app with all its dependencies into a container.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "What does 'CI' stand for in CI/CD?",
+                "options": [
+                    "Central Information",
+                    "Cloud Integration",
+                    "Continuous Integration",
+                    "Code Improvement"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Continuous Integration is the practice of merging all developer working copies to a shared baseline.",
+                "difficulty": "easy"
+            },
+            {
+                "question": "Which tool is commonly used for Infrastructure as Code (IaC)?",
+                "options": [
+                    "Photoshop",
+                    "Terraform",
+                    "Slack",
+                    "Postman"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Terraform allows codifying APIs into declarative configuration files.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What is Kubernetes used for?",
+                "options": [
+                    "Writing unit tests",
+                    "Orchestrating and managing containers",
+                    "Hosting static websites",
+                    "Compiling Java"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Kubernetes (K8s) automates the deployment, scaling, and management of containerized apps.",
+                "difficulty": "medium"
+            },
+            {
+                "question": "What is 'Blue-Green Deployment'?",
+                "options": [
+                    "A colorful UI theme",
+                    "Two identical environments for zero-downtime releases",
+                    "Deploying on Fridays",
+                    "A type of database replication"
+                ],
+                "correctAnswer": 1,
+                "explanation": "One environment (Blue) is live, while the other (Green) is updated and then switched.",
+                "difficulty": "hard"
+            }
+        ]
+    }
+]
